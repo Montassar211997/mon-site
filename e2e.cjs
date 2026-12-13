@@ -1,0 +1,22 @@
+const {chromium}=require('playwright')
+;(async()=>{
+ const browser=await chromium.launch({channel:'msedge',headless:true})
+ try{
+ const p=await browser.newPage({viewport:{width:390,height:844}})
+ p.on('pageerror',console.error)
+ p.setDefaultTimeout(4800)
+ await p.goto(process.env.BASE_URL||'http://127.0.0.1:8766')
+ await p.locator('.game').first().click()
+ if(await p.locator('#start').isEnabled())throw Error('target')
+ await p.locator('.preset').first().click()
+ for(let i=0;i<4;i++)await p.locator('.person').nth(i).fill('J'+i)
+ await p.click('#start')
+ await p.getByText('Démarrer').click()
+ await p.getByText('Saisir la manche',{exact:false}).click()
+ await p.locator('.pts').first().fill('210')
+ await p.locator('.pts').last().fill('50')
+ await p.getByText('Valider').click()
+ await p.getByText('Terminée').waitFor()
+ console.log('E2E OK')
+ }finally{await browser.close()}
+})()

@@ -1,0 +1,342 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RACHMA · Carnet de scores</title><style>*{box-sizing:border-box}body{margin:0;background:#f8f7f1;color:#173e35;font:16px/1.5 "Segoe UI",Arial,sans-serif}header{background:#fffef9;border-bottom:1px solid #dedfd6}nav,main{width:min(1120px,92%);margin:auto}nav,.row,.between,.brand,.actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap}nav{min-height:80px;gap:26px}.brand{font-size:23px;font-weight:950;letter-spacing:1px;margin-right:auto;gap:9px}.brand img{width:39px}a{color:inherit;text-decoration:none;font-weight:650}nav a:not(.brand){font-size:15px}nav a:hover,.link{color:#137460;text-decoration:underline}main{padding:36px 0 70px}.hero{background:radial-gradient(ellipse at 76% 50%,#216551,#0b4036 70%);border-radius:28px;color:#fffbee;position:relative;overflow:hidden;padding:44px 5%}.hero svg{position:absolute;right:0;top:0;width:46%;height:100%}.hero>div{position:relative;z-index:1;width:58%}h1,h2,h3,p{margin:0 0 14px}h1{font-size:clamp(32px,4vw,54px);letter-spacing:-2px;line-height:1.08}h2{font-size:26px;letter-spacing:-.8px}h3{font-size:21px}h1 em{font:italic 1.09em Georgia;color:#ffcd74}.hero p{color:#d4e6dc;margin:17px 0 25px}button,.btn,input,select{font:inherit;border-radius:13px;padding:13px 18px;border:1px solid #d5ded6;color:inherit;background:white;max-width:100%}button,.btn{cursor:pointer;font-weight:650;transition:.18s}button:hover,.btn:hover{transform:translateY(-2px);box-shadow:0 5px 14px #163f3615}button:disabled{opacity:.4;cursor:default}.primary,.selected{background:#115447;color:white;border-color:transparent}.gold{background:#ffca69;border-color:transparent;color:#193e34}.ghost{background:transparent;border-color:#ffffff63}.between{justify-content:space-between}.section{margin:32px 0 15px}.section h2{margin:0}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.game,.box,dialog{border:1px solid #e0e3db;background:white;border-radius:21px;padding:22px;box-shadow:0 3px 5px #173e3505}.game{text-align:left;display:block;padding:10px 10px 16px}.game svg{width:100%;height:128px;border-radius:14px;display:block;margin-bottom:10px}.game .between,.game small{padding:0 8px}.game b{font-size:21px}.game i{font-style:normal;font-size:22px}.box{margin-bottom:14px;overflow-wrap:anywhere}.muted,small{color:#62746d;font-weight:400}small{font-size:14px}.narrow{max-width:740px;margin:auto}label{display:block;font-weight:600;margin:14px 0}input,select{display:block;width:100%;margin-top:6px}.actions{margin-top:20px}.actions>*{flex:auto}dialog{width:min(450px,94%);color:inherit}dialog::backdrop{background:#082e27a8}.qr{display:block;width:240px;max-width:100%;margin:auto}.scores{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.scores strong{display:block;font-size:48px}progress{width:100%;accent-color:#d99e31}.tag{font-size:13px;background:#e2f3e8;color:#175b45;border-radius:25px;padding:6px 12px;font-weight:bold}.line{padding:13px 0;border-top:1px solid #eee}.line button{padding:7px 12px}output{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#842f21;color:white;padding:15px;border-radius:14px;z-index:10;width:max-content;max-width:90%}.empty{text-align:center;padding:24px;border:1px dashed #cbd5cd;border-radius:16px}.danger{color:#aa3b2b}.mini{font-size:13px;text-transform:uppercase;letter-spacing:2px;font-weight:bold;color:#ffcd74;margin-bottom:14px}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}nav{gap:15px;padding:14px 0}.hero svg{width:40%}.hero>div{width:66%}.hero{padding:30px}.brand{width:100%}}
+@media(max-width:600px){main{padding-top:18px}.hero{padding:23px 18px}.hero svg{width:43%;height:145px;top:5px;right:-9px}.mini{font-size:10px}.hero>div{width:100%}.hero h1{font-size:29px;max-width:65%}.hero p{margin:22px 0 14px;font-size:14px}.hero .row{gap:6px}.hero button{padding:12px 9px;font-size:14px}.grid{gap:10px}.game{padding:6px 6px 12px}.game svg{height:96px}.game b{font-size:18px}.game small{font-size:12px}.box{padding:16px}nav a:not(.brand){font-size:13px}nav{gap:11px}.brand{font-size:19px}.brand img{width:32px}h2{font-size:22px}.scores strong{font-size:37px}.section{margin-top:22px}}
+@media print{header,main,button,.actions{display:none}dialog{position:static;border:none}}
+nav{gap:17px}nav button{font-size:14px;padding:8px 12px;border-color:#c9d8ce;background:transparent}
+.qrbtn{display:flex;gap:7px;align-items:center}#language{font-size:16px;background:#e2f3e8}
+[dir=rtl] body{font-family:Tahoma,'Segoe UI',sans-serif;line-height:1.7}
+[dir=rtl] .brand{margin-right:0;margin-left:auto;direction:ltr}
+[dir=rtl] .hero svg{right:auto;left:0}
+[dir=rtl] h1,[dir=rtl] h2,[dir=rtl] .mini{letter-spacing:normal}
+[dir=rtl] h1{line-height:1.38}
+[dir=rtl] h1 em{font:inherit;color:#ffcd74}
+[dir=rtl] .game{text-align:right}
+[dir=rtl] input[type=number],[dir=rtl] input[type=email]{direction:ltr;text-align:right}
+@media(max-width:950px){nav{gap:10px}.brand{width:auto}}
+@media(max-width:600px){nav{gap:9px}.brand{font-size:16px;gap:4px}.brand img{width:26px}nav button,#language{padding:6px;font-size:13px}.qrbtn{gap:4px}.hero svg{max-width:39%}}
+</style><link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48cmVjdCB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgcng9IjI1IiBmaWxsPSIjMTI0YTNmIi8+PHBhdGggZD0iTTI1IDIwdjYwTTQzIDIwdjYwTTYxIDIwdjYwTTc5IDIwdjYwIiBzdHJva2U9IiNmZmY2ZGYiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTEyIDcwTDkwIDMwIiBzdHJva2U9IiNmZmJmNTUiIHN0cm9rZS13aWR0aD0iOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PC9zdmc+Cg=="><body><header><nav id="nav"></nav></header><main id="app"></main><dialog id="modal"></dialog><output id="toast" hidden></output><script>const wifiURL='http://10.132.49.71:8766/'</script><script>const dictionary=Object.fromEntries(`Accueil|الرئيسية
+Historique|السجل
+Essai sur cet appareil|تجربة على هذا الجهاز
+Espace café|فضاء المقهى
+Admin|الإدارة
+Mon compte|حسابي
+Connexion|تسجيل الدخول
+Déconnexion|تسجيل الخروج
+Carnet de scores|دفتر النتائج
+À vous de jouer.|حان دوركم للعب.
+On compte les points.|ونحن نحسب النقاط.
+Suivez vos scores en direct, entre amis ou au café.|تابعوا نتائجكم مباشرة مع الأصدقاء أو في المقهى.
+Nouvelle partie|مباراة جديدة
+Rejoindre|انضمام
+Choisissez votre jeu|اختاروا لعبتكم
+4 jeux|٤ ألعاب
+Belote|بلوت
+Rami|رامي
+Domino|دومينو
+Chkobba|شكبّة
+4 joueurs · Équipes|٤ لاعبين · فريقان
+2 à 6 joueurs|من لاعبين إلى ٦
+2 à 4 joueurs|من لاعبين إلى ٤
+2 ou 4 · Tunisienne|لاعبان أو ٤ · تونسية
+Parties récentes|آخر المباريات
+Tout voir →|عرض الكل ←
+Vos parties apparaîtront ici dès le premier lancement.|ستظهر مبارياتكم هنا عند بدء أول مباراة.
+← Accueil|الرئيسية →
+Variante d’essai · règles à valider|نسخة تجريبية · القواعد قيد المراجعة
+Équipes · points déclarés|فريقان · النقاط المعلنة
+Pénalités · le plus bas gagne|نقاط جزائية · يفوز الأقل
+Points · le plus haut gagne|نقاط · يفوز الأعلى
+Individuel · points remportés|فردي · النقاط المكتسبة
+Équipes · points remportés|فريقان · النقاط المكتسبة
+Duel · total avec bonus inclus|مواجهة ثنائية · المجموع مع المكافآت
+Équipes · total avec bonus inclus|فريقان · المجموع مع المكافآت
+Fin après une manche dès qu’un total atteint ou dépasse le seuil.|تنتهي المباراة في نهاية الجولة عند بلوغ الهدف أو تجاوزه.
+Le plus grand total gagne.|يفوز صاحب أعلى مجموع.
+Le plus petit total gagne.|يفوز صاحب أقل مجموع.
+Victoire partagée en cas d’égalité. Bonus à compter manuellement.|عند التعادل يشترك المتعادلون في الفوز. تُحسب المكافآت يدويًا.
+À combien de points se termine la partie ?|كم نقطة لإنهاء المباراة؟
+Ou objectif personnalisé|أو حدّد هدفًا خاصًا
+1 à 9 999|من 1 إلى 9999
+Joueurs|اللاعبون
+Joueur|اللاعب
+Équipe|الفريق
+Prénom ou pseudo|الاسم أو اللقب
+Responsable de saisie|مسؤول تسجيل النقاط
+Vous tenez les scores. L’objectif sera verrouillé.|أنت مسؤول عن تسجيل النقاط. لا يمكن تغيير الهدف بعد البدء.
+Vous tenez les scores|أنت مسؤول عن تسجيل النقاط
+Vous|أنت
+Vérifier la partie →|مراجعة المباراة ←
+Fermer|إغلاق
+Démarrer|بدء المباراة
+Objectif|الهدف
+points|نقطة
+pts|نقطة
+En cours|جارية
+Terminée|انتهت
+Annulée|ملغاة
+Inviter|دعوة
+accès|مشاركون
+Lecture seule|للمشاهدة فقط
+Rang|الترتيب
+Saisir la manche|تسجيل الجولة
+Manches|الجولات
+Manche|الجولة
+Aucune manche saisie.|لم تُسجّل أي جولة بعد.
+Annuler la dernière manche|التراجع عن الجولة الأخيرة
+Annuler la partie|إلغاء المباراة
+Corriger|تصحيح
+Valider|تأكيد
+N°|رقم
+Confirmer cette modification ?|هل تؤكد هذا التغيير؟
+Rejoindre une partie|الانضمام إلى مباراة
+Code ou lien|الرمز أو الرابط
+Code invalide|رمز غير صالح
+Votre pseudo de connexion|اسمك المستعار
+Rejoindre en lecture seule|الانضمام للمشاهدة فقط
+Rejoindre la partie|الانضمام إلى المباراة
+Ouvrir RACHMA|فتح RACHMA
+QR de la plateforme|رمز المنصة
+Scannez sur le même réseau Wi-Fi.|امسح الرمز وأنت متصل بنفس شبكة الواي فاي.
+Lancez d’abord « RACHMA WiFi.cmd » sur le PC.|شغّل أولًا ملف « RACHMA WiFi.cmd » على الحاسوب.
+Lien|الرابط
+Imprimer|طباعة
+Établissement|المؤسسة
+Nom de la table|اسم الطاولة
+Table 01|الطاولة 01
+Ajouter une table|إضافة طاولة
+Créez un compte pour gérer vos tables →|أنشئ حسابًا لإدارة طاولاتك ←
+partie(s)|مباراة
+Ouvrir|فتح
+QR Code|رمز الاستجابة السريعة
+Désactiver|تعطيل
+Réactiver|إعادة التفعيل
+Identifiant|المعرّف
+Enregistrez votre profil invité pour conserver votre historique.|سجّل حسابك للاحتفاظ بسجل مبارياتك.
+E-mail|البريد الإلكتروني
+Mot de passe|كلمة المرور
+10 caractères minimum|١٠ أحرف على الأقل
+Créer mon compte|إنشاء حساب
+Notifications|الإشعارات
+Activer les notifications|تفعيل الإشعارات
+Notifications activées|تم تفعيل الإشعارات
+Notifications dans l’application|إشعارات داخل التطبيق
+Aucune notification.|لا توجد إشعارات.
+score actualisé|تم تحديث النتيجة
+Administration|الإدارة
+Variantes d’essai|القواعد التجريبية
+Suspendre|تعليق
+Comptes|الحسابات
+Débloquer|رفع الحظر
+Bloquer|حظر
+Établissements · tables|المؤسسات · الطاولات
+Journal|سجل العمليات
+Configuration incorrecte|إعدادات غير صحيحة
+Actualisez la partie|حدّث المباراة
+Entrez tous les scores entre 0 et 9 999|أدخل كل النتائج بين 0 و9999
+Points entiers de 0 à 9 999 requis.|يجب إدخال أعداد صحيحة بين 0 و9999.
+Connexion perdue. Vérifiez les scores avant de réessayer.|انقطع الاتصال. تحقّق من النتائج قبل المحاولة مجددًا.
+Accès refusé|رُفض الوصول
+Introuvable ou accès refusé|غير موجود أو غير متاح
+Partie complète|اكتمل عدد اللاعبين
+Partie fermée|المباراة مغلقة
+Table indisponible|الطاولة غير متاحة
+Variante indisponible|القواعد غير متاحة
+Aucune variante disponible.|لا توجد قواعد متاحة.
+Une partie est déjà en cours.|توجد مباراة جارية بالفعل.
+Créez un compte pour gérer vos tables.|أنشئ حسابًا لإدارة طاولاتك.
+Partie modifiée ou fermée. Actualisez.|تغيّرت المباراة أو انتهت. حدّث الصفحة.
+Connexion impossible|تعذّر تسجيل الدخول
+Adresse et 10 caractères minimum requis|أدخل البريد الإلكتروني وكلمة مرور من 10 أحرف على الأقل
+Adresse, table ou pseudo déjà utilisé.|البريد أو الطاولة أو اللقب مستخدم بالفعل.
+Demande incorrecte|طلب غير صالح
+Utilisez des noms distincts.|استخدم أسماء مختلفة.
+Nom requis, 30 caractères maximum.|الاسم مطلوب ولا يتجاوز 30 حرفًا.
+Choisissez un objectif entre 1 et 9 999.|اختر هدفًا بين 1 و9999.
+Nombre de joueurs incorrect.|عدد اللاعبين غير صحيح.`.split('\n').map(s=>s.split('|')))
+const phrases=Object.keys(dictionary).sort((a,b)=>b.length-a.length).map(k=>k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'))
+const french=new RegExp('(?<![a-zA-ZÀ-ÿ])('+phrases.join('|')+')(?![a-zA-ZÀ-ÿ])','gu')
+let arabic=false
+try{arabic=localStorage.rachmaLanguage==='ar'}catch{}
+function translate(s){return arabic?s.replace(french,k=>dictionary[k]).replace(/^(🏆 .*?) et /,'$1 و '):s}
+const originals=new WeakMap()
+function localize(){
+ document.documentElement.lang=arabic?'ar':'fr'
+ document.documentElement.dir=arabic?'rtl':'ltr'
+ document.title=translate('RACHMA · Carnet de scores')
+ observer.disconnect()
+ const walk=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT)
+ let node
+ while(node=walk.nextNode()){
+  if(node.parentElement.closest('script,style,svg,bdi,[data-raw]'))continue
+  if(!originals.has(node))originals.set(node,node.data)
+  const value=translate(originals.get(node))
+  if(value!==node.data)node.data=value
+ }
+ for(const el of document.querySelectorAll('[placeholder],[aria-label]')){
+  let attr=el.hasAttribute('placeholder')?'placeholder':'aria-label'
+  if(!originals.has(el))originals.set(el,el.getAttribute(attr))
+  el.setAttribute(attr,translate(originals.get(el)))
+ }
+ const sw=document.getElementById('language')
+ if(sw)sw.textContent=arabic?'Français':'العربية'
+ observer.observe(document.body,{childList:true,subtree:true})
+}
+function switchLanguage(){
+ arabic=!arabic
+ try{localStorage.rachmaLanguage=arabic?'ar':'fr'}catch{}
+ localize()
+}
+const observer=new MutationObserver(localize)
+localize()
+
+</script><script>const $=id=>document.getElementById(id),esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#39;")
+const btn=(title,action,cls='')=>`<button type="button" class="${cls}" onclick="${action}">${title}</button>`
+let H,D,T='',timer,step,rule,target,amount,notifyTimer,routeNo=0
+function error(e){let t=$('toast');(modal.open?modal:document.body).append(t);t.hidden=false;t.textContent=e.message;clearTimeout(notifyTimer);notifyTimer=setTimeout(()=>t.hidden=true,3800)}
+window.onunhandledrejection=e=>error(e.reason)
+
+let memory=[]
+try{memory=JSON.parse(localStorage.rachmaDemo||'[]')}catch{}
+async function api(a,b={}){
+ if(a=='home')return {history:memory,catalog:{"0-v1": {"game": "Belote", "mode": "\u00c9quipes \u00b7 points d\u00e9clar\u00e9s", "teams": true, "limits": [4, 4], "presets": [200, 400, 600], "low": false}, "1-v1": {"game": "Rami", "mode": "P\u00e9nalit\u00e9s \u00b7 le plus bas gagne", "teams": false, "limits": [2, 6], "presets": [100, 200, 500], "low": true}, "2-v1": {"game": "Rami", "mode": "Points \u00b7 le plus haut gagne", "teams": false, "limits": [2, 6], "presets": [100, 200, 500], "low": false}, "3-v1": {"game": "Domino", "mode": "Individuel \u00b7 points remport\u00e9s", "teams": false, "limits": [2, 4], "presets": [50, 100, 150], "low": false}, "4-v1": {"game": "Domino", "mode": "\u00c9quipes \u00b7 points remport\u00e9s", "teams": true, "limits": [4, 4], "presets": [50, 100, 150], "low": false}, "5-v1": {"game": "Chkobba", "mode": "Duel \u00b7 total avec bonus inclus", "teams": false, "limits": [2, 2], "presets": [11, 21, 31], "low": false}, "6-v1": {"game": "Chkobba", "mode": "\u00c9quipes \u00b7 total avec bonus inclus", "teams": true, "limits": [4, 4], "presets": [11, 21, 31], "low": false}},off:[],notes:[]}
+ let d=memory.find(x=>x.id==b.id)
+ if(a=='view')return structuredClone(d)
+ if(a=='create'){
+ let n=b.names,r=H.catalog[b.rule],labels=r.teams?[n.slice(0,2).join(' & '),n.slice(2).join(' & ')]:n
+ if(!b.target||new Set(n).size!=n.length)throw Error('Configuration incorrecte')
+ d={id:crypto.randomUUID().replaceAll('-','').slice(0,24),config:r,labels,target:b.target,status:'En cours',mine:true,connected:1,version:0,rows:[],date:new Date().toLocaleDateString('fr')}
+ memory.unshift(d)
+ }else{
+ if(!d||d.version!==b.version||d.status!='En cours')throw Error('Actualisez la partie')
+ if(['add','edit'].includes(a)&&!b.points.every(x=>Number.isInteger(x)&&x>=0&&x<=9999))throw Error('Entrez tous les scores entre 0 et 9 999')
+ if(a=='add')d.rows.push(b.points)
+ if(a=='edit')d.rows[b.index]=b.points
+ if(a=='undo')d.rows.pop()
+ if(a=='cancel')d.status='Annulée'
+ d.version++
+ }
+ d.totals=d.labels.map((_,i)=>d.rows.reduce((s,r)=>s+r[i],0))
+ d.winners=[]
+ if(Math.max(...d.totals)>=d.target){
+ let best=(d.config.low?Math.min:Math.max)(...d.totals)
+ d.winners=d.totals.flatMap((x,i)=>x===best?[i]:[])
+ d.status='Terminée'
+ }
+ try{localStorage.rachmaDemo=JSON.stringify(memory)}catch{}
+ return {id:d.id}
+}
+function show(html){app.innerHTML='<div class="narrow">'+html+'</div>'}
+function dialog(html){document.body.append($('toast'));modal.innerHTML=html;modal.showModal()}
+function go(p){modal.close();if(location.hash=='#'+p)route();else location.hash=p}
+const games=['Belote','Rami','Domino','Chkobba']
+function art(i){
+ const hero=i<0
+ function card(x,y,r,v,c){
+ let red=c=='♥'||c=='♦',color=red?'#cd4639':'#173e35'
+ return `<g transform="translate(${x} ${y}) rotate(${r})"><rect x="-49" y="-70" width="104" height="150" rx="10" fill="#153b3226"/><rect x="-52" y="-75" width="104" height="150" rx="10" fill="#fff9e9" stroke="#d4c6a9"/><rect x="-44" y="-67" width="88" height="134" rx="5" fill="none" stroke="#dfd7bf"/><g fill="${color}" font-family="Georgia" text-anchor="middle"><text x="-32" y="-43" font-size="23" font-weight="bold">${v}</text><text x="-32" y="-23" font-size="20">${c}</text><text y="25" font-size="70">${c}</text><text transform="rotate(180)" x="-32" y="-43" font-size="23">${v}</text></g></g>`
+ }
+ function tile(x,y,r,dark){
+ return `<g transform="translate(${x} ${y}) rotate(${r})"><rect x="-37" y="-69" width="78" height="150" rx="12" fill="#11282066"/><rect x="-39" y="-75" width="78" height="150" rx="12" fill="${dark?'#153c36':'#fff9e7'}"/><path d="M-32 0H32" stroke="#afac91" stroke-width="2"/>${[[-18,-56],[18,-56],[0,-36],[-18,-16],[18,-16],[-18,17],[0,36],[18,55]].map(([a,b])=>`<circle cx="${a}" cy="${b}" r="6" fill="${dark?'#fff2cd':'#163f33'}"/>`).join('')}</g>`
+ }
+ return `<svg aria-hidden="true" viewBox="0 0 420 270" style="background:${['#f8dfcf','#d9e8dc','#f4e6c3','#dbe6f3'][i]||'transparent'}"><g fill="none" stroke="${hero?'#ffda9740':'#ffffff88'}">${[106,124,142,160,178].map(r=>`<circle cx="210" cy="140" r="${r}"/>`).join('')}</g>${[[54,83],[347,53],[369,189],[101,216]].map(([x,y])=>`<path transform="translate(${x} ${y})" fill="${hero?'#ffcc6c':'#c49548'}" d="M0 -15Q1 -1 12 0Q1 1 0 15Q-1 1 -12 0Q-1 -1 0 -15"/>`).join('')}<g transform="translate(210 135) scale(${hero?1.18:1.16})">${i==2?tile(-39,0,-17,true)+tile(40,5,17,false):i==1?card(-62,5,-20,'7','♣')+card(0,-8,0,'8','♣')+card(62,5,20,'9','♣'):i==3?card(-34,0,-13,'7','♦')+card(34,3,14,'A','♣'):card(-42,0,-19,'K','♠')+card(25,-7,11,'A','♥')+(hero?'<g transform="translate(84 48) scale(.72)">'+tile(0,0,33,true)+'</g>':'')}</g></svg>`
+}
+function cards(){return '<div class="grid">'+games.map((g,i)=>`<button class="game" onclick="setup(${i})">${art(i)}<div class="between"><b>${g}</b><i>↗</i></div><small>${['4 joueurs · Équipes','2 à 6 joueurs','2 à 4 joueurs','2 ou 4 · Tunisienne'][i]}</small></button>`).join('')+'</div>'}
+function historyList(all=false){return H.history.length?H.history.slice(0,all?undefined:3).map(d=>`<a class="box between" href="#g/${d.id}"><div>${d.config.game} · ${raw(d.labels.join(' / '))}<br><small>${d.date} · Objectif ${d.target}</small></div><b>${d.totals.join(' – ')}</b><span class="tag">${d.status}</span></a>`).join(''):'<div class="empty muted">Vos parties apparaîtront ici dès le premier lancement.</div>'}
+function home(){app.innerHTML=`<section class="hero">${art(-1)}<div><div class="mini">✦ &nbsp; Carnet de scores</div><h1>À vous de jouer.<br><em>On compte les points.</em></h1><p>Suivez vos scores en direct, entre amis ou au café.</p><div class="row">${btn('＋ Nouvelle partie',"go('new')",'gold')}${btn('Historique',"go('history')",'ghost')}</div></div></section><div class="section between"><h2>Choisissez votre jeu</h2><small>4 jeux</small></div>${cards()}<div class="section between"><h2>Parties récentes</h2><a class="link" href="#history">Tout voir →</a></div>${historyList()}`}
+function invite(){dialog('<h2>Rejoindre une partie</h2><label>Code ou lien<input id="code"></label>'+actions('Rejoindre',"joinCode()"))}
+function joinCode(){let s=$('code').value.trim().split('/').pop();if(!/^[\w-]{24}$/.test(s))throw Error('Code invalide');go('g/'+s)}
+const actions=(label,fn)=>'<div class="actions">'+btn('Fermer','modal.close()')+btn(label,fn,'primary')+'</div>'
+function setup(i){
+ let variants=Object.keys(H.catalog).filter(k=>H.catalog[k].game==games[i]&&!H.off.includes(k))
+ if(!variants.length)return show('Aucune variante disponible.')
+ show(`<a href="#">← Accueil</a><h1>${games[i]}</h1><div class="box"><label>Variante d’essai · règles à valider<select onchange="configure(this.value)">${variants.map(k=>`<option value="${k}">${H.catalog[k].mode}</option>`).join('')}</select></label><div id="config"></div></div>`)
+ configure(variants[0]);scrollTo(0,0)
+}
+function configure(k){
+ rule=k;target=null
+ let r=H.catalog[k];amount=r.limits[0]
+ $('config').innerHTML=`<p class="muted">Fin après une manche dès qu’un total atteint ou dépasse le seuil. ${r.low?'Le plus petit':'Le plus grand'} total gagne. Victoire partagée en cas d’égalité. Bonus à compter manuellement.</p><h3>À combien de points se termine la partie ?</h3><div class="row">${r.presets.map(x=>btn(x+' pts','pick('+x+',this)','preset')).join('')}</div><label>Ou objectif personnalisé<input id="custom" type="number" min="1" max="9999" placeholder="1 à 9 999" oninput="pick(+this.value)"></label><div id="players"></div><p>Responsable de saisie · <b>Vous</b></p><div id="summary"></div><div class="actions"><button class="primary" id="start" disabled onclick="review()">Vérifier la partie →</button></div>`
+ players()
+}
+function players(){
+ let r=H.catalog[rule],prev=names()
+ $('players').innerHTML=`<div class="between"><h3>Joueurs (${amount})</h3><div>${amount>r.limits[0]?btn('−','amount--;players()'):''} ${amount<r.limits[1]?btn('+','amount++;players()'):''}</div></div>`+Array.from({length:amount},(_,i)=>`<label>${r.teams?'Équipe '+(i<2?'A':'B')+' · ':''}Joueur ${i+1}<input maxlength="30" class="person" oninput="check()" value="${esc(prev[i]||'')}" placeholder="Prénom ou pseudo"></label>`).join('')
+ check()
+}
+function names(){return [...document.querySelectorAll('.person')].map(x=>x.value.trim())}
+function pick(x,el){target=x;if(el)$('custom').value='';document.querySelectorAll('.preset').forEach(b=>b.classList.toggle('selected',b===el));check()}
+function check(){let n=names();$('start').disabled=!(Number.isInteger(target)&&target>0&&target<=9999&&n.every(Boolean)&&new Set(n.map(x=>x.toLowerCase())).size==amount)}
+function review(){
+ let r=H.catalog[rule];dialog(`<h2>${r.game} · ${target} points</h2><p>${r.mode}</p><p>${names().map((n,i)=>(r.teams&&i%2==0?'<br>Équipe '+(i?'B':'A')+' · ':'')+raw(n)).join(' ')}</p>Vous tenez les scores. L’objectif sera verrouillé.${actions('Démarrer','createGame(this)')}`)
+}
+async function createGame(el){el.disabled=true;try{go('g/'+(await api('create',{rule,target,names:names(),table:T})).id)}finally{el.disabled=false}}
+
+function platformURL(){return location.protocol=='file:'||['localhost','127.0.0.1'].includes(location.hostname)?wifiURL:location.origin+'/'}
+function share(path,title){
+ let url=path?location.origin+'/#'+path:platformURL(),query='?s='+encodeURIComponent(url)
+ dialog(`<h2>${esc(title)}</h2><img class="qr" alt="QR Code" src="${location.protocol=='file:'?'data:image/png;base64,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':'/qr'+query}">${!path&&url.startsWith('http:')?'<p>Scannez sur le même réseau Wi-Fi.</p>':''}${!path&&location.origin!=new URL(url).origin?'<p>Lancez d’abord « RACHMA WiFi.cmd » sur le PC.</p>':''}<input dir="ltr" aria-label="Lien" readonly value="${esc(url)}" onclick="this.select()"><div class="actions">${location.protocol=='file:'?'':'<a class="btn" target="_blank" href="/pdf'+query+'">PDF</a>'}${btn('Imprimer','print()')}${btn('Fermer','modal.close()','primary')}</div>`)
+}
+async function live(id,n){
+ if(n!=routeNo)return
+ try{
+ let d=await api('view',{id});if(n!=routeNo)return
+ if(d.join)return show(`<h1>${d.game}</h1><div class="box">${d.status=='En cours'?'<label>Votre pseudo de connexion<input id="alias" maxlength="30"></label>'+btn('Rejoindre en lecture seule',"join('"+id+"')",'primary'):d.status}</div>`)
+ if(D?.version!==d.version||D?.connected!==d.connected){
+ D=d;let active=d.status=='En cours',edit=active&&d.mine
+ show(`<div class="between"><h1>${d.config.game}</h1><span class="tag">${d.status}</span></div><div class="between"><h3>Objectif · ${d.target} pts</h3>${false?btn('Inviter ↗',"share('g/'+D.id,'Rejoindre la partie')"):''}</div><p class="muted">${d.config.mode} · ${d.mine?'Vous tenez les scores':'Lecture seule'} · ${d.connected} accès</p>${d.winners.length?'<h2>🏆 '+d.winners.map(i=>raw(d.labels[i])).join(' et ')+'</h2>':''}<div class="scores">${d.labels.map((l,i)=>`<div class="box"><small>Rang ${1+d.totals.filter(x=>d.config.low?x<d.totals[i]:x>d.totals[i]).length}</small><br><b>${raw(l)}</b><strong>${d.totals[i]}</strong><progress max="${d.target}" value="${d.totals[i]}"></progress></div>`).join('')}</div>${edit?btn('＋ Saisir la manche '+(d.rows.length+1),'roundForm()','primary'):''}<div class="section"><h2>Manches</h2>${d.rows.map((r,i)=>`<div class="line between">N° ${i+1}<b>${r.join(' / ')}</b>${edit?btn('Corriger','roundForm('+i+')'):''}</div>`).reverse().join('')||'Aucune manche saisie.'}</div>${edit?'<div class="actions">'+(d.rows.length?btn('Annuler la dernière manche',"changeGame('undo')"):'')+btn('Annuler la partie',"changeGame('cancel')",'danger')+'</div>':''}`)
+ }
+ if(false)timer=setTimeout(()=>live(id,n),2000)
+ }catch(e){error(e);if(n==routeNo)timer=setTimeout(()=>live(id,n),5000)}
+}
+async function join(id){await api('join',{id,alias:$('alias').value.trim()});route()}
+function roundForm(i){
+ dialog(`<h2>Manche ${(i??D.rows.length)+1}</h2><p>${D.config.mode}</p>`+D.labels.map((x,j)=>`<label>${raw(x)}<input class="pts" type="number" inputmode="numeric" min="0" max="9999" required value="${D.rows[i]?.[j]??''}"></label>`).join('')+actions('Valider',"changeGame('"+(i==null?'add':'edit')+"',"+i+","+D.version+")"))
+}
+async function changeGame(a,index,version=D.version){
+ let points=[...document.querySelectorAll('.pts')].map(e=>e.valueAsNumber)
+ if(a!='add'&&!confirm(translate('Confirmer cette modification ?')))return
+ await api(a,{id:D.id,version,index,points});modal.close();route()
+}
+function cafe(){
+ show(`<h1>Espace café</h1>${H.email?`<div class="box"><label>Établissement<input id="venue" maxlength="30" value="${esc(H.tables[0]?.[1]||'')}"></label><label>Nom de la table<input id="label" maxlength="30" placeholder="Table 01"></label>${btn('Ajouter une table',"act('seat',{venue:$('venue').value.trim(),label:$('label').value.trim()})",'primary')}</div>`:'<a class="link" href="#account">Créez un compte pour gérer vos tables →</a>'}${H.tables.map(([t,v,l,on,count],i)=>`<div class="box"><h3>${raw(v+' · '+l)}</h3>${count} partie(s)<div class="actions">${on?`<a class="btn" href="#t/${t}">Ouvrir</a>${btn('QR Code',"share('t/"+t+"',H.tables["+i+"].slice(1,3).join(' · '))")}`:''}${btn(on?'Désactiver':'Réactiver',"act('switch',{table:'"+t+"'})")}</div></div>`).join('')}`)
+}
+async function act(a,b={}){await api(a,b);route()}
+function account(){
+ show('<h1>Mon compte</h1><div class="box">'+(H.email?esc(H.email)+'<p>Identifiant · '+H.uid+'</p>'+btn('Déconnexion',"act('logout')"):`<p>Enregistrez votre profil invité pour conserver votre historique.</p><label>E-mail<input id="email" type="email"></label><label>Mot de passe<input id="pass" type="password" placeholder="10 caractères minimum"></label><div class="actions">${['register','login'].map((a,i)=>btn(i?'Connexion':'Créer mon compte',"act('"+a+"',{email:$('email').value.trim(),password:$('pass').value})",i?'':'primary')).join('')}</div>`)+'</div>')
+}
+async function subscribe(){
+ let s=await navigator.serviceWorker.ready
+ let sub=await s.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:H.key})
+ await api('subscribe',{sub});alert(translate('Notifications activées'))
+}
+async function adminPage(){
+ let d=await api('admin')
+ show('<h1>Administration</h1><h2>Variantes d’essai</h2>'+Object.entries(H.catalog).map(([k,r])=>'<div class="line between">'+r.game+' · '+r.mode+btn(H.off.includes(k)?'Réactiver':'Suspendre',"act('toggle',{id:'"+k+"'})")+'</div>').join('')+'<h2>Comptes</h2>'+d.users.map(([id,e,b])=>'<div class="line between">'+esc(e)+(id!=H.uid?btn(b?'Débloquer':'Bloquer',"act('block',{id:'"+id+"'})"):'')+'</div>').join('')+'<h2>Établissements · tables</h2>'+d.venues.map(x=>esc(x.join(' · '))).join('<br>')+'<h2>Journal</h2>'+d.events.map(x=>esc(x.join(' · '))).join('<br>'))
+}
+async function route(){
+ let n=++routeNo;clearTimeout(timer);D=null;T='';modal.close();scrollTo(0,0)
+ let [p,id]=location.hash.slice(1).split('/')
+ if(['g','t'].includes(p)&&!/^[\w-]{24}$/.test(id))p=''
+ app.innerHTML=''
+ H=await api('home');if(n!=routeNo)return
+ nav.innerHTML=`<a class="brand" href="#"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48cmVjdCB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgcng9IjI1IiBmaWxsPSIjMTI0YTNmIi8+PHBhdGggZD0iTTI1IDIwdjYwTTQzIDIwdjYwTTYxIDIwdjYwTTc5IDIwdjYwIiBzdHJva2U9IiNmZmY2ZGYiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTEyIDcwTDkwIDMwIiBzdHJva2U9IiNmZmJmNTUiIHN0cm9rZS13aWR0aD0iOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PC9zdmc+Cg==" alt="">RACHMA</a><button data-raw id="language" onclick="switchLanguage()">العربية</button><button class="qrbtn" onclick="share('','Ouvrir RACHMA')"><svg width="17" height="17" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 1h6v6H1zM11 1h6v6h-6zM1 11h6v6H1zM11 10v4h3v3m3-7v3m-7 4h2m4 0h2"/></svg> QR de la plateforme</button><a href="#">Accueil</a><a href="#history">Historique</a><span class="tag">Essai sur cet appareil</span>`
+ if(p=='g')return live(id,n)
+ if(p=='t'){
+ let t=await api('table',{table:id});T=id
+ app.innerHTML='<h1>'+raw(t.title)+'</h1>'+(t.id?btn('Rejoindre la partie',"go('g/"+t.id+"')",'primary'):'<h2>Nouvelle partie</h2>'+cards());return
+ }
+ if(p=='new')app.innerHTML='<h1>Nouvelle partie</h1><h2>Choisissez votre jeu</h2>'+cards()
+ else if(p=='history')show('<h1>Historique</h1>'+historyList(true))
+ else if(p=='account')account()
+ else if(p=='cafe')cafe()
+ else if(p=='admin')adminPage()
+ else if(p=='notes'){
+ show('<h1>Notifications</h1>'+(H.key&&'PushManager' in window?btn('Activer les notifications','subscribe()'):'<p>Notifications dans l’application</p>')+(H.notes.map(([m,g,s])=>`<a class="box between" href="#g/${g}">${s?'':'● '}${esc(m)} →</a>`).join('')||'Aucune notification.'))
+ await api('read')
+ }else home()
+}
+window.onhashchange=route
+
+route()
+
+</script></body></html>
