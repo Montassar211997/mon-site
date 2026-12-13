@@ -190,7 +190,7 @@ const observer=new MutationObserver(localize)
 localize()
 
 </script><script>const $=id=>document.getElementById(id),esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#39;")
-const btn=(title,action,cls='')=>`<button type="button" class="${cls}" onclick="${action}">${title}</button>`
+const raw =esc ; const btn=(title,action,cls='')=>`<button type="button" class="${cls}" onclick="${action}">${title}</button>`
 let H,D,T='',timer,step,rule,target,amount,notifyTimer,routeNo=0
 function error(e){let t=$('toast');(modal.open?modal:document.body).append(t);t.hidden=false;t.textContent=e.message;clearTimeout(notifyTimer);notifyTimer=setTimeout(()=>t.hidden=true,3800)}
 window.onunhandledrejection=e=>error(e.reason)
